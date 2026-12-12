@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#17152d">
+<title>Rejina — Our Anime Love Story ♡</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+:root{--night:#17152d;--deep:#262044;--pink:#ff9ecb;--lav:#c5b4ff;--cream:#fff5fb;--muted:#d4c8df;--gold:#ffe2a8;--glass:rgba(255,255,255,.085);--line:rgba(255,255,255,.17)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:linear-gradient(160deg,#211c42,#17152d 55%,#301d40);color:var(--cream);font-family:'DM Sans',sans-serif;min-height:100vh;overflow-x:hidden}button,input,textarea{font:inherit}button{cursor:pointer}
+#stars{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none;background:radial-gradient(ellipse at 70% 10%,rgba(130,103,185,.35),transparent 40%),radial-gradient(ellipse at 15% 70%,rgba(205,107,160,.15),transparent 42%)}
+.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;animation:twinkle 2.8s infinite alternate}
+@keyframes twinkle{to{opacity:.15;transform:scale(.5)}}@keyframes drift{50%{transform:translateY(-12px) rotate(3deg)}}@keyframes floatup{to{transform:translateY(-110vh) rotate(220deg);opacity:0}}@keyframes reveal{from{opacity:0;transform:translateY(14px) scale(.98)}to{opacity:1;transform:none}}@keyframes sway{50%{transform:rotate(7deg) translateY(-5px)}}@keyframes glow{50%{box-shadow:0 0 35px rgba(255,158,203,.45)}}
+header{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:12px max(16px,calc((100vw - 1080px)/2));background:rgba(18,15,38,.76);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.logo{font-family:'Playfair Display',serif;color:var(--pink);letter-spacing:.06em}.logo span{color:var(--gold)}.nav{display:flex;gap:7px}.nav button,.soundless{background:var(--glass);border:1px solid var(--line);color:var(--cream);border-radius:30px;padding:8px 12px;font-size:.78rem}
+.wrap{width:min(1060px,calc(100% - 30px));margin:auto}.hero{min-height:88vh;display:grid;place-items:center;text-align:center;padding:48px 0 70px;position:relative}.hero-content{max-width:760px;animation:reveal .8s both}
+.eyebrow{font-size:.7rem;letter-spacing:.25em;text-transform:uppercase;color:var(--gold)}h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500}h1{font-size:clamp(3.3rem,11vw,7.5rem);line-height:.95;margin:18px 0 12px}h1 em{font-style:italic;color:var(--pink)}.sub{font-size:clamp(1rem,2.7vw,1.2rem);line-height:1.8;color:var(--muted);max-width:590px;margin:18px auto 26px}
+.btn{border:0;border-radius:40px;padding:13px 22px;font-weight:700;color:#2a1837;background:linear-gradient(120deg,#ffd6e8,#d5c4ff);box-shadow:0 10px 28px rgba(207,157,222,.2);transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.07)}.btn.ghost{background:var(--glass);border:1px solid var(--line);color:var(--cream);box-shadow:none}.btn.sm{padding:9px 15px;font-size:.83rem}
+.anime-scene{width:min(520px,90vw);height:280px;margin:28px auto 0;position:relative;overflow:hidden;border:1px solid var(--line);border-radius:28px;background:linear-gradient(180deg,#4a4778 0%,#b27fa8 60%,#f4b5c8 100%);box-shadow:0 25px 70px rgba(0,0,0,.3)}
+.moon{position:absolute;width:72px;height:72px;border-radius:50%;background:#fff0d8;right:14%;top:15%;box-shadow:0 0 45px #fff0d8}
+.hill{position:absolute;bottom:-50px;width:120%;height:150px;border-radius:50% 50% 0 0;background:#342c59;left:-10%}.hill.two{bottom:-85px;left:20%;background:#242344}
+.person{position:absolute;bottom:28px;width:85px;height:150px;animation:drift 4s ease-in-out infinite}.person .head{position:absolute;top:0;left:14px;width:57px;height:62px;border-radius:48% 48% 45% 45%;background:#ffd9c7;z-index:2}.person .hair{position:absolute;z-index:3;top:-9px;left:6px;width:73px;height:55px;background:#29233d;border-radius:55% 50% 25% 30%;clip-path:polygon(5% 0,100% 0,92% 85%,76% 63%,65% 100%,49% 65%,34% 100%,25% 62%,0 90%)}.person .body{position:absolute;bottom:0;left:5px;width:76px;height:100px;border-radius:30px 30px 5px 5px;background:#f4a6c5}.person.her{left:calc(50% - 100px)}.person.her .hair{background:#49304c}.person.her .body{background:#f4a6c5}.person.him{left:calc(50% + 10px);animation-delay:-1.7s}.person.him .hair{background:#29283e}.person.him .body{background:#b7b1ed}.spark{position:absolute;color:#fff0cf;font-size:20px;animation:drift 3s infinite}
+.section{padding:62px 0;scroll-margin-top:70px}.heading{text-align:center;margin-bottom:27px}.heading .eyebrow{margin-bottom:8px}.heading h2{font-size:clamp(2.1rem,6vw,3.6rem);margin:0 0 8px}.heading p{color:var(--muted);line-height:1.7;max-width:600px;margin:auto}
+.panel{background:linear-gradient(145deg,rgba(255,255,255,.105),rgba(255,255,255,.035));border:1px solid var(--line);border-radius:24px;padding:clamp(20px,4vw,34px);box-shadow:0 20px 55px rgba(0,0,0,.2);backdrop-filter:blur(12px)}
+.story{max-width:800px;margin:auto;text-align:center}.story h3{font-size:2rem;color:var(--pink);margin:0 0 16px}.story p{font-family:'Playfair Display',serif;font-size:clamp(1.08rem,2.8vw,1.35rem);line-height:1.9;color:#fff0f7;white-space:pre-line}.signature{color:var(--gold);font-family:'Playfair Display',serif;font-style:italic;font-size:1.35rem}
+.worlds{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.world{min-height:170px;text-align:left;display:flex;flex-direction:column;justify-content:space-between;transition:.22s}.world:hover{transform:translateY(-5px);border-color:rgba(255,158,203,.6)}.world .emoji{font-size:2rem}.world h3{font-size:1.4rem;margin:12px 0 5px}.world p{color:var(--muted);font-size:.86rem;line-height:1.55;margin:0}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:15px}.interactive{text-align:center;min-height:250px;display:flex;flex-direction:column;align-items:center;justify-content:center}.big{font-size:2.7rem}.interactive h3{font-size:1.6rem;margin:8px 0}.interactive p{color:var(--muted);line-height:1.6;max-width:420px}.result{min-height:48px;color:var(--pink);font-family:'Playfair Display',serif;font-size:1.2rem;line-height:1.5;margin:10px 0}
+.garden{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.flower{border:1px solid var(--line);background:var(--glass);border-radius:20px;padding:18px 10px;color:var(--cream);font-size:2.2rem;transition:.2s}.flower:hover{transform:translateY(-5px) rotate(-3deg);background:rgba(255,158,203,.13)}.flower small{display:block;font-size:.75rem;color:var(--muted);margin-top:7px}
+.gift-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.gift{min-height:130px;background:linear-gradient(145deg,rgba(255,158,203,.18),rgba(197,180,255,.1));border:1px solid var(--line);border-radius:20px;color:var(--cream);font-size:2.4rem;transition:.25s}.gift:hover{transform:scale(1.04);box-shadow:0 0 25px #d98eb955}.gift small{display:block;font-size:.72rem;color:var(--muted);margin-top:8px}
+.timeline{display:grid;gap:12px;max-width:700px;margin:auto}.moment{display:flex;gap:15px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:17px;background:var(--glass)}.moment b{font-size:1.4rem}.moment span{color:var(--muted);line-height:1.5}
+textarea,input{width:100%;border:1px solid var(--line);border-radius:15px;background:rgba(255,255,255,.06);color:var(--cream);padding:13px}textarea{min-height:100px;resize:vertical}::placeholder{color:#b9abc8}
+footer{text-align:center;padding:55px 15px 75px;color:var(--muted)}footer strong{display:block;font-family:'Playfair Display',serif;font-size:1.8rem;color:var(--pink);font-weight:500;margin-bottom:8px}
+.modal{display:none;position:fixed;inset:0;z-index:60;background:rgba(8,6,20,.78);backdrop-filter:blur(10px);place-items:center;padding:18px}.modal.show{display:grid}.modalbox{width:min(540px,100%);text-align:center;background:linear-gradient(145deg,#3b2c58,#211b3a);border:1px solid var(--line);border-radius:25px;padding:28px;animation:reveal .3s}.modalbox h3{font-size:2rem;color:var(--pink);margin:10px}.modalbox p{font-family:'Playfair Display',serif;font-size:1.3rem;line-height:1.7}.x{float:right;background:none;border:0;color:white;font-size:1.5rem}
+#floaters{position:fixed;inset:0;pointer-events:none;z-index:50;overflow:hidden}.floater{position:absolute;bottom:-30px;animation:floatup linear forwards}
+.toast{position:fixed;bottom:18px;left:50%;transform:translate(-50%,20px);opacity:0;z-index:90;background:#ffe0ed;color:#281b38;padding:11px 18px;border-radius:40px;transition:.25s;pointer-events:none}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:760px){.worlds{grid-template-columns:repeat(2,1fr)}.gift-grid{grid-template-columns:repeat(2,1fr)}.garden{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:560px){header{padding:11px 13px}.nav button{font-size:.7rem;padding:8px 10px}.hero{min-height:82vh}.anime-scene{height:235px}.person{transform:scale(.85);transform-origin:bottom}.section{padding:45px 0}.split{grid-template-columns:1fr}.worlds{gap:9px}.world{min-height:155px;padding:16px}.garden{gap:8px}.flower{padding:14px 5px;font-size:1.8rem}.gift{min-height:115px}.panel{border-radius:20px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<div id="stars"></div><div id="floaters"></div>
+<header><div class="logo">REJINA <span>♡</span> ANIME WORLD</div><div class="nav"><button onclick="go('story')">Our story</button><button onclick="go('surprises')">Surprises</button></div></header>
+<main>
+<section class="hero wrap">
+ <div class="hero-content">
+  <div class="eyebrow">A little anime universe · made only for Rejina</div>
+  <h1>For <em>Rejina</em> ♡</h1>
+  <div style="font-size:1.1rem;color:var(--gold);letter-spacing:.12em">ONE HEART · TWO SOULS · INFINITE MEMORIES</div>
+  <p class="sub">Aap meri kahaani ka woh khoobsurat chapter hain jise main kabhi khatam nahi karna chahta. Aaj aapke liye ek chhoti si anime duniya banayi hai. Har jagah ek surprise chhupa hai. 🥰</p>
+  <button class="btn" onclick="go('story')">Enter our little world ✨</button>
+  <div class="anime-scene" aria-label="Original anime-inspired couple watching the sunset">
+   <div class="moon"></div><span class="spark" style="left:18%;top:20%">✦</span><span class="spark" style="left:42%;top:12%">✧</span><span class="spark" style="right:22%;top:40%">✦</span>
+   <div class="hill"></div><div class="hill two"></div>
+   <div class="person her"><div class="hair"></div><div class="head"></div><div class="body"></div></div>
+   <div class="person him"><div class="hair"></div><div class="head"></div><div class="body"></div></div>
+  </div>
+  <div style="font-size:.72rem;letter-spacing:.16em;color:#e5cfe4;margin-top:13px">A QUIET EVENING, A BEAUTIFUL BEGINNING</div>
+ </div>
+</section>
+
+<section class="section wrap" id="story">
+ <div class="heading"><div class="eyebrow">Episode 01 · The beginning</div><h2>Ek kahaani, sirf aapke naam</h2><p>Kuch log zindagi mein aate hain aur aam se din ko bhi special bana dete hain.</p></div>
+ <div class="panel story"><h3>Dear Rejina, 🌷</h3>
+ <p>Aapko pata hai, kabhi-kabhi mujhe lagta hai ki meri life ki sabse pyaari coincidence aap hain.
+
+Aapse baat karte-karte aap meri routine ka woh hissa ban gayi hain jiska main har din intezaar karta hoon. Aapka naam dekh kar smile aa jaana, aapki baaton ko dobara yaad karna, aur aapse milne ke khayal se excited ho jaana—ye sab mere liye bahut special hai.
+
+Main aapse koi filmy perfection ka vaada nahi karta. Main bas itna chahta hoon ki aap mere saath apni asli self reh sakein. Aapki khushi, aapki comfort, aapke dreams aur aapki feelings—sab mere liye important hain.
+
+Jab bhi hum saath hon, main chahta hoon ki aapko lage ki aapko suna ja raha hai, samjha ja raha hai aur respect di ja rahi hai. Main galti kar sakta hoon, lekin seekhne aur behtar banne ki koshish kabhi nahi chhodna chahta.
+
+Aap meri favourite notification se kahin zyada hain. Aap ek aisi feeling hain jise main words mein poori tarah explain nahi kar sakta.
+
+I love you, Rejina. Aap meri favourite kahaani hain. ❤️</p>
+ <div class="signature">— Hamesha aapka, with love ♡</div></div>
+</section>
+
+<section class="section wrap" id="worlds">
+ <div class="heading"><div class="eyebrow">Episode 02 · Choose a portal</div><h2>Choose your little adventure</h2><p>Har portal ek alag surprise kholta hai. Aapki marzi, aapka adventure.</p></div>
+ <div class="worlds">
+  <div class="panel world" onclick="openGift('Moonlight Garden','Aaj chaand bhi thoda zyada khoobsurat lag raha hai, kyunki is kahaani mein Rejina hain. 🌙')"><div class="emoji">🌙</div><div><h3>Moonlight Garden</h3><p>Chaand ke neeche ek secret message.</p></div></div>
+  <div class="panel world" onclick="go('garden')"><div class="emoji">🌸</div><div><h3>Flower Garden</h3><p>Har phool ke saath ek pyaari baat.</p></div></div>
+  <div class="panel world" onclick="go('gifts')"><div class="emoji">🎁</div><div><h3>Mystery Gifts</h3><p>8 little surprises unlock kijiye.</p></div></div>
+  <div class="panel world" onclick="go('games')"><div class="emoji">💞</div><div><h3>Love Arcade</h3><p>Mini games aur cute challenges.</p></div></div>
+  <div class="panel world" onclick="go('future')"><div class="emoji">🪐</div><div><h3>Future Planet</h3><p>Woh memories jo hum banana chahte hain.</p></div></div>
+  <div class="panel world" onclick="openGift('The final secret','Rejina, agar is poori duniya mein ek hi cheez choose karni ho, toh main phir se aapko choose karunga. ❤️')"><div class="emoji">💌</div><div><h3>Final Secret</h3><p>Ek message jo end mein bhi saath rahe.</p></div></div>
+ </div>
+</section>
+
+<section class="section wrap" id="garden">
+ <div class="heading"><div class="eyebrow">Episode 03 · A garden for you</div><h2>Pick a flower, Rejina 🌷</h2><p>Har flower par tap kijiye. Har ek mein ek alag feeling hai.</p></div>
+ <div class="garden">
+  <button class="flower" onclick="openGift('Pink rose','Aapki smile is rose se bhi zyada khoobsurat hai. 🌹')">🌹<small>Rose</small></button>
+  <button class="flower" onclick="openGift('Cherry blossom','Aapke saath har season spring jaisa lag sakta hai. 🌸')">🌸<small>Blossom</small></button>
+  <button class="flower" onclick="openGift('Sunflower','Aap jahan hoti hain, meri attention wahi khinch jaati hai. 🌻')">🌻<small>Sunflower</small></button>
+  <button class="flower" onclick="openGift('Tulip','Aapki simplicity hi aapki special beauty hai. 🌷')">🌷<small>Tulip</small></button>
+  <button class="flower" onclick="openGift('White flower','Aapke saath ek peaceful aur gentle sa pyaar chahiye. 🤍')">🤍<small>Peace</small></button>
+  <button class="flower" onclick="openGift('Lavender','Aapki baaton mein ek alag sa sukoon hai. 💜')">💜<small>Lavender</small></button>
+  <button class="flower" onclick="openGift('Little daisy','Aapki chhoti si smile mera favourite view hai. 🌼')">🌼<small>Daisy</small></button>
+  <button class="flower" onclick="openGift('Magic flower','Aap meri kahaani ka sabse magical part hain. ✨')">✨<small>Magic</small></button>
+ </div>
+</section>
+
+<section class="section wrap" id="gifts">
+ <div class="heading"><div class="eyebrow">Episode 04 · Unlock the boxes</div><h2>8 gifts, 8 little feelings</h2><p>Har gift ko ek baar kholiye. Kya pata aapka favourite kaunsa ho.</p></div>
+ <div class="gift-grid">
+  <button class="gift" onclick="openGift('Gift 01 · A smile','Aapki smile ke liye main hazaar baar silly jokes suna sakta hoon. 😚')">🎀<small>Open gift 01</small></button>
+  <button class="gift" onclick="openGift('Gift 02 · A hug','Ek warm, gentle hug—jab bhi aapko zaroorat ho. 🤗')">🎁<small>Open gift 02</small></button>
+  <button class="gift" onclick="openGift('Gift 03 · A promise','Main aapki baat sununga, aapki respect karunga aur seekhta rahunga. 🤍')">💝<small>Open gift 03</small></button>
+  <button class="gift" onclick="openGift('Gift 04 · A date','Ek sunset walk, favourite snack aur bina jaldi kiye dher saari baatein. 🌅')">🌷<small>Open gift 04</small></button>
+  <button class="gift" onclick="openGift('Gift 05 · A song','Kabhi aapke saath baith kar sirf favourite songs sunna hai. 🎶')">🎧<small>Open gift 05</small></button>
+  <button class="gift" onclick="openGift('Gift 06 · A memory','Ek din hum aaj ki yaad karke phir se smile karenge. 📸')">📸<small>Open gift 06</small></button>
+  <button class="gift" onclick="openGift('Gift 07 · A wish','Aapke sapne poore hon. Aapko woh khushi mile jiski aap haqdar hain. 🌠')">🌠<small>Open gift 07</small></button>
+  <button class="gift" onclick="openGift('Gift 08 · My heart','Mera dil kehta hai: Rejina, aap bahut special hain. I love you. ❤️')">💗<small>Open gift 08</small></button>
+ </div>
+</section>
+
+<section class="section wrap" id="games">
+ <div class="heading"><div class="eyebrow">Episode 05 · Love arcade</div><h2>Let's play, jaan 💞</h2><p>Chhoti si masti. Aapka smile hi high score hai.</p></div>
+ <div class="split">
+  <div class="panel interactive"><div class="big">🎡</div><h3>Spin a love wish</h3><p>Ek random pyaara sa message aapke naam.</p><div class="result" id="spinResult">Wheel aapka intezaar kar raha hai.</div><button class="btn sm" onclick="spin()">Spin for Rejina ♡</button></div>
+  <div class="panel interactive"><div class="big">💌</div><h3>Pick your date</h3><p>Aap apni dream date choose kijiye.</p><div style="display:flex;gap:7px;flex-wrap:wrap;justify-content:center"><button class="btn sm ghost" onclick="datePick('Sunset picnic 🌅')">Sunset</button><button class="btn sm ghost" onclick="datePick('Rainy chai date ☕')">Chai</button><button class="btn sm ghost" onclick="datePick('Stargazing night 🌌')">Stars</button></div><div class="result" id="dateResult">Aapki choice?</div></div>
+  <div class="panel interactive"><div class="big">🤗</div><h3>Virtual hug</h3><p>Doori ho ya paas, ek hug toh banta hai.</p><div class="result" id="hugResult">Tap kijiye, Rejina.</div><button class="btn sm" onclick="hug()">Send a hug ♡</button></div>
+  <div class="panel interactive"><div class="big">💖</div><h3>How much love?</h3><p>Ek tap se pyaar ka meter check kijiye.</p><div class="result" id="meterResult">Meter ready hai…</div><button class="btn sm" onclick="meter()">Check love meter</button></div>
+ </div>
+</section>
+
+<section class="section wrap" id="future">
+ <div class="heading"><div class="eyebrow">Episode 06 · Future planet</div><h2>Memories we still have to make</h2><p>Yeh promises nahi jo waqt ko baandh dein—bas pyaare se dreams hain, jinhe hum milkar sach kar sakte hain.</p></div>
+ <div class="timeline">
+  <div class="moment"><b>🌅</b><span><strong>First sunset together</strong><br>Ek shaam, bina kisi hurry ke, bas aap aur main.</span></div>
+  <div class="moment"><b>📷</b><span><strong>Our silly photo collection</strong><br>Natural smiles, funny poses aur real memories.</span></div>
+  <div class="moment"><b>🍰</b><span><strong>Favourite dessert date</strong><br>Aapki pasand ka dessert share karna.</span></div>
+  <div class="moment"><b>🌧️</b><span><strong>Rainy day conversations</strong><br>Chai, baarish aur endless baatein.</span></div>
+  <div class="moment"><b>🌌</b><span><strong>One night under the stars</strong><br>Apne dreams aur silly wishes share karna.</span></div>
+ </div>
+</section>
+
+<section class="section wrap" id="wish">
+ <div class="heading"><div class="eyebrow">Final episode · A wish for you</div><h2>Rejina's wish star 🌠</h2><p>Apni wish likhiye. Yeh aapke browser mein save hogi; kisi ko send nahi hogi.</p></div>
+ <div class="panel" style="max-width:650px;margin:auto;text-align:center"><div style="font-size:2.5rem">🌟</div><textarea id="wishText" placeholder="Aapki wish kya hai, Rejina?"></textarea><button class="btn" style="margin-top:13px" onclick="saveWish()">Save my wish ✨</button><div class="result" id="wishMessage"></div></div>
+</section>
+</main>
+<footer><strong>Rejina, you are my favourite plot twist. ♡</strong><span>Made with love, care and a little anime magic.</span><div style="font-size:.75rem;margin-top:9px">No voice-over · No forced music · Just your little universe</div></footer>
+<div class="modal" id="modal" onclick="if(event.target===this)closeModal()"><div class="modalbox"><button class="x" onclick="closeModal()">×</button><div style="font-size:2.2rem">💌</div><h3 id="modalTitle">A little surprise</h3><p id="modalText"></p><button class="btn sm" onclick="closeModal()">Keep this in my heart ♡</button></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const $=id=>document.getElementById(id);
+function go(id){$(id).scrollIntoView({behavior:'smooth'})}
+function openGift(t,m){$('modalTitle').textContent=t;$('modalText').textContent=m;$('modal').classList.add('show');sprinkle(13)}
+function closeModal(){$('modal').classList.remove('show')}
+const wishes=['Aapki smile hamesha aise hi chamakti rahe. 🌷','Aapke sapne ek-ek karke poore hon. 🌠','Aapko har din pyaar, peace aur respect mile. 🤍','Aapke liye duniya mein dher saari khushiyan hon. 💗','Aap kabhi apni value bhooliye mat. ✨','Aapki har nayi memory beautiful ho. 🌸'];
+function spin(){$('spinResult').textContent='Spinning… ✨';setTimeout(()=>$('spinResult').textContent=wishes[Math.floor(Math.random()*wishes.length)],650)}
+function datePick(s){$('dateResult').textContent=s+' — meri taraf se approved! ❤️'}
+function hug(){$('hugResult').textContent='Rejina ko ek warm, safe aur tight virtual hug! 🤗💗';sprinkle(24)}
+function meter(){$('meterResult').textContent='∞ / 100 — because pyaar ka meter numbers se nahi naapte. 💖';sprinkle(20)}
+function saveWish(){let v=$('wishText').value.trim();if(!v){$('wishMessage').textContent='Pehle apni wish likhiye. ♡';return}$('wishMessage').textContent='Aapki wish save ho gayi. Dil se dua hai ki aap khush rahein. 🌟';try{localStorage.setItem('rejinaWish',v)}catch(e){}sprinkle(25)}
+function sprinkle(n){const root=$('floaters');for(let i=0;i<n;i++){let s=document.createElement('span');s.className='floater';s.textContent=['♡','✦','🌸','💗'][Math.floor(Math.random()*4)];s.style.left=Math.random()*100+'vw';s.style.fontSize=(15+Math.random()*20)+'px';s.style.animationDuration=(3+Math.random()*3)+'s';root.appendChild(s);setTimeout(()=>s.remove(),6500)}}
+function toast(t){let x=$('toast');x.textContent=t;x.classList.add('show');setTimeout(()=>x.classList.remove('show'),2200)}
+for(let i=0;i<100;i++){let s=document.createElement('i');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.opacity=Math.random();s.style.animationDelay=(-Math.random()*3)+'s';$('stars').appendChild(s)}
+try{let w=localStorage.getItem('rejinaWish');if(w)$('wishText').value=w}catch(e){}
+</script>
+</body></html>
